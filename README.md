@@ -23,8 +23,3 @@ A scalable, enterprise-level logistics platform for shipment management, vehicle
 - `/backend` - Spring Boot microservices
 - `/frontend` - React web application
 - `/infrastructure` - Docker, deployment, CI/CD
-
-## Next Steps
-- Scaffold backend and frontend applications
-- Implement authentication, APIs, and integrations
-- Set up Docker and infrastructure
